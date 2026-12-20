@@ -83,6 +83,7 @@
 #     n=n//10
 # print(rev)
 
+# to calculate digit counts
 # n=int(input("Enter a number:"))
 # count=0
 # if n==0:
@@ -92,6 +93,8 @@
 #       n//=10
 #       count+=1
 #    print(count)
+
+#basic logic of prime no
 
 # n=int(input("Enter a number:"))
 # is_Prime=0
@@ -111,19 +114,18 @@
 #         count+=1
 # print(count)
 
+#PRIME number optimised
+
 # n=int(input("Enter a number:"))
 # n=abs(n)
 # is_Prime=True
-
 # if (n<2):
 #     print("Neither prime nor composite")
 # else:
 #     for i in range(2,int(n**0.5)+1):
 #         if n%i==0:
 #             is_Prime=False
-            
-#             break
-    
+#             break    
 #     if(is_Prime):
 #         print("Prime")
 #     else:
@@ -208,23 +210,31 @@
 #     fact = fact * i
 #     print(fact)
 
-n= int(input("Enter a number:"))
-original = n
+# n= int(input("Enter a number:"))
+# original = n
 
-total = 0
-while n>0:
-    rem = n % 10
-    fact = 1
-    for i in range(1,rem+1):
-        fact = fact * i
-        print("Fact:",fact)
-    total = total + fact
-    print(total)
-    n = n // 10
-if total == original :
-    print("Strong")
-else :
-    print("Not Strong")
+# total = 0
+# while n>0:
+#     rem = n % 10
+#     fact = 1
+#     for i in range(1,rem+1):
+#         fact = fact * i
+#         print("Fact:",fact)
+#     total = total + fact
+#     print(total)
+#     n = n // 10
+# if total == original :
+#     print("Strong")
+# else :
+#     print("Not Strong")
 
-    
+
+n=int(input("Enter a number:"))
+n1=int(input("Enter a number:"))
+gcd=1
+for i in range(1,min(n,n1)+1):
+    if n % i == 0 and n1 % i == 0:
+        gcd = i
+print(gcd)
+
 
